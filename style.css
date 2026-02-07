@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Arial", sans-serif;
+  background: white;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  text-align: center;
+  padding: 60px 40px;
+  max-width: 900px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-direction: column;
+}
+
+#playMusicBtn {
+  display: block;
+}
+
+.valentine-image {
+  max-width: 300px;
+  height: auto;
+  border-radius: 10px;
+  flex-shrink: 0;
+  display: none;
+}
+
+.valentine-image.show {
+  display: block;
+}
+
+.content {
+  flex: 1;
+  display: none;
+}
+
+.content.show {
+  display: block;
+}
+
+h1 {
+  font-size: 2.5em;
+  color: #ff1744;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.message-box {
+  min-height: 40px;
+  font-size: 1.3em;
+  color: #ff1744;
+  margin-top: 30px;
+  font-weight: bold;
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.button-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn {
+  border: none;
+  border-radius: 0;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  padding: 15px 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn-yes {
+  background: #4caf50;
+  color: white;
+  min-width: 120px;
+}
+
+.btn-yes:hover {
+  background: #45a049;
+}
+
+.btn-no {
+  background: #f44336;
+  color: white;
+  min-width: 120px;
+}
+
+.btn-no:hover {
+  background: #da190b;
+}
+
+.btn-play {
+  background: #2196f3;
+  color: white;
+  min-width: 200px;
+  font-size: 16px;
+}
+
+.btn-play:hover {
+  background: #0b7dda;
+}
+
+.celebration {
+  margin-top: 30px;
+  font-size: 3em;
+}
